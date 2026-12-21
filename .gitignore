@@ -1,0 +1,7 @@
+# Project-Specific
+data/
+.env
+venv/
+
+# PyCharm
+.idea/
