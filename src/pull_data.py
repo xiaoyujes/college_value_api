@@ -53,6 +53,16 @@ FIELDS = [
     "latest.school.instructional_expenditure_per_fte",
     "latest.school.faculty_salary",
     "latest.school.ft_faculty_rate",
+    # degree share by field
+    "latest.academics.program_percentage.engineering",
+    "latest.academics.program_percentage.computer",
+    "latest.academics.program_percentage.business_marketing",
+    "latest.academics.program_percentage.health",
+    "latest.academics.program_percentage.education",
+    "latest.academics.program_percentage.biological",
+    "latest.academics.program_percentage.psychology",
+    "latest.academics.program_percentage.social_science",
+    "latest.academics.program_percentage.visual_performing",
     # target feature
     "latest.earnings.10_yrs_after_entry.median",
 ]
